@@ -13,6 +13,10 @@
 
 [Surface Results](Surface-Results)
 
+[TBD Structure](TBD_Structure)
+
+[TSD Structure](TSD_Structure)
+
 [TAS Code Specific Enums](TAS-Code-Specific-Enums)
 
 # Other
