@@ -1,0 +1,1 @@
+[Graphical Representation](https://user-images.githubusercontent.com/26113670/94033120-8f682b80-fdb8-11ea-9abd-20bde314a41f.png)
