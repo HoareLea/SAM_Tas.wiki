@@ -1,3 +1,4 @@
+[Graphical Representation](https://user-images.githubusercontent.com/26113670/94033119-8ecf9500-fdb8-11ea-88c0-0d62efe234e3.png)
 
 * TBDDocument
 * Building
