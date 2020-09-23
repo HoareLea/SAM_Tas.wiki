@@ -13,5 +13,7 @@
 
 [Surface Results](Surface-Results)
 
+[TAS Code Specific Enums](TAS-Code-Specific-Enums)
+
 # Other
 [About TAS](About-TAS)
