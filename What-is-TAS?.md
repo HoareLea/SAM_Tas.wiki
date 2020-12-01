@@ -62,3 +62,4 @@ factors on:
 •	Energy consumption
 •	Required plant size
 
+**View coefficient** is a parameter specifying the degree to which radiation from the emitter contributes to the occupants’perception of the radiant environment. This parameter is used solely in the calculation of the Tas outputs Mean Radiant Temperature and Resultant Temperature.
