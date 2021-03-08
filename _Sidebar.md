@@ -3,7 +3,7 @@
 - _Introduction_:   
 [Home](Home)  
 [What is TAS?](What-is-TAS%3F)  
-[Getting Started](Getting-Started)
+[Getting Started](Getting-Started)  
 [About TAS](About-TAS)
 
 - _TAS_:  
