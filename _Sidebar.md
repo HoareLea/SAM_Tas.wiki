@@ -2,8 +2,9 @@
 
 - _Introduction_:   
 [Home](Home)  
-[What is TAS?](What-is-TAS%3F)
+[What is TAS?](What-is-TAS%3F)  
 [Getting Started](Getting-Started)
+[About TAS](About-TAS)
 
 - _TAS_:
 [Building Results](Building-Results)  
@@ -14,6 +15,3 @@
 [TSD Structure](TSD_Structure)  
 [TPD Structure](TPD_Structure)  
 [TAS Code Specific Enums](TAS-Code-Specific-Enums)  
-
-- _Other_:  
-[About TAS](About-TAS)
