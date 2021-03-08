@@ -1,6 +1,8 @@
-Welcome to the SAM_Tas wiki!
+<img src="https://user-images.githubusercontent.com/26113670/109425591-dbab3d80-79e0-11eb-9c82-e95d1aaf6c04.png" width="800">
 
-when creating Internal Floors build as it was for ceiling. Floors from gbXML are set as 'Outer'
-_Side Facing Zone_
+## So - what is SAM_Tas? ![SAM_gbXML](https://github.com/HoareLea/SAM_Tas/blob/master/Grasshopper/SAM.Analytical.Grasshopper.Tas/Resources/SAM_TasT3D.png)
 
-_When this value is set to 'Outer' it means that, viewed from the currently selected zone, the ordering of the construction's layers is reversed with respect to that defined in the Constructions table. Otherwise this value will be set to "Inner" and it means that, viewed from the selected zone the ordering of the construction's layers is as shown on the Constructions table._
+## Getting Started
+* [About Tas](About-Tas)  
+* [Tas example](Tas-example)  
+
