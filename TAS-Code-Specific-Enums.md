@@ -1,4 +1,4 @@
-In TAS object numbering starts from:
+In TAS objects, the numbering starts from:
 
 - Zone Surfaces, Internal Conditions, TBD Zones, start from 0 
 - Materials, Constructions, T3D Zones, TSD Zones, start from 1 
