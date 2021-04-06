@@ -1,39 +1,39 @@
-This section contains the building result variables that give total load over all output zones, and the parameters for outside conditions.
+This section contains the building result variables that give the total load over all the output zones and the parameters for the outside conditions.
  
 
 **Heating Profile**
 
-The total heating load over all output zones in the building, irrespective of output selection [Unit: Watts].
+The total heating load over all of the output zones in the building, irrespective of output selection [Unit: Watts].
 
  
 
 **Cooling Profile**
 
-The total cooling load over all output zones in the building, irrespective of output selection [Unit: Watts].
+The total cooling load over all the output zones in the building, irrespective of output selection [Unit: Watts].
 
  
 
 **Latent Addition Profile**
 
-The latent addition load over all output zones in the building, irrespective of output selection [Unit: Watts].
+The latent addition load over all of the output zones in the building, irrespective of the output selection [Unit: Watts].
 
  
 
 **Latent Removal Profile**
 
-The latent removal load over all output zones in the building, irrespective of output selection [Unit: Watts].
+The latent removal load over all the output zones in the building, irrespective of output selection [Unit: Watts].
 
  
 
 **Global Radiation**
 
-Total solar radiation intensity on a horizontal plane [Unit: Watts per square metre].
+Total solar radiation intensity on a horizontal plane [Unit: Watts per square meter].
 
  
 
 **Diffuse Radiation**
 
-Diffuse sky radiation intensity on a horizontal plane [Unit: Watts per square metre].
+Diffused sky radiation intensity on a horizontal plane [Unit: Watts per square meter].
 
  
 
@@ -57,7 +57,7 @@ The outdoor relative humidity as read from the model's weather data. [Unit: %]
 
 **Wind Speed**
 
-The wind speed at a height of 10 meters above the ground [Unit: meters per second]
+The wind speed is at a height of 10 meters above the ground [Unit: meters per second]
 
  
 
