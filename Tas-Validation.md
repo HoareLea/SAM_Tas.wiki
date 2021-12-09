@@ -13,4 +13,5 @@ If you want to go to Surface Level then sum (in Tas this are all Building Elemen
 Qair (Heat released into the zone which has been temporarily stored in the air (positive when the dyr air buld temperature is falling, negative when it is rising)   
  
 Qair = (densityAir * Volume * specificHeatCapacity)( dTair)/(timestep) [W]   
-`Qair = (1.21 [kg/m3] * Volume [m3] * 1012 [J/kgK])(Tair - Tairlasttimestep[K])/(3600 [s]) [W]   `
+
+`Zone (Solar Gain) =  Sum all Surface (Internal Solar Gain) [W] `
