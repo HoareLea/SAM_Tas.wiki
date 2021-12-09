@@ -1,6 +1,6 @@
 The best source for validation is:   
 1. https://www.edsl.net/validation/
-2. refer to 'A-Tas Theory Manual'
+2. refer to [A-Tas Theory Manual](https://github.com/HoareLea/SAM_Tas/blob/master/Documentation/TAS_Theory.pdf)
 
 I tried to replicate Load (for each hour) for Cooling Design Day using:   
 `Load = Zone (Solar Gain + Lighting Gain + Infiltration Ventilation Gain + Air Movement Gain + Building Heat Transfer + External Conduction Opaque + External Conduction Glazing + Occupant Sensible Gain + Equipment Sensible Gain) [W]`   
