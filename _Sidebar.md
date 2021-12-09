@@ -3,8 +3,8 @@
 - _Introduction_:   
 [Home](Home)  
 [What is TAS?](What-is-TAS%3F)  
-[About TAS](About-TAS)
-[Tas Validation](Tas-Validation)
+[About TAS](About-TAS)   
+[Tas Validation](Tas-Validation)   
 
 - _TAS_:  
 [Building Results](Building-Results)  
