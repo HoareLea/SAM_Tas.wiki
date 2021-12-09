@@ -16,4 +16,4 @@ Qair = (densityAir * Volume * specificHeatCapacity)( dTair)/(timestep) [W]
 
 `Zone (Solar Gain) =  Sum all Surface (Internal Solar Gain) [W] `
 
-[Variable Definition](https://www.edsl.net/htmlhelp/Results_Viewer/)
+[Variable Definition *see Output Filters](https://www.edsl.net/htmlhelp/Results_Viewer/)
