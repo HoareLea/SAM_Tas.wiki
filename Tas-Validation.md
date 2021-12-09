@@ -15,3 +15,5 @@ Qair (Heat released into the zone which has been temporarily stored in the air (
 Qair = (densityAir * Volume * specificHeatCapacity)( dTair)/(timestep) [W]   
 
 `Zone (Solar Gain) =  Sum all Surface (Internal Solar Gain) [W] `
+
+[Variable Definition](https://www.edsl.net/htmlhelp/Results_Viewer/)
